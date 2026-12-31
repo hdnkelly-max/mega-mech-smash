@@ -2,9 +2,11 @@
 
 A giant robot versus giant monsters game for iPad. It runs in the browser, with nothing to install.
 
-- 15 missions and a monster sandbox
+- 15 missions, endless Boss Brawl and a monster sandbox
 - 10 monsters and 24 weapons
-- Climb buildings, slam from rooftops and knock the bosses' heads off
+- Call in helper mechs, and grab, throw and slam monsters
+- Climb buildings and knock the bosses' heads off
+- Play stats stay on the device
 
 ## Play on an iPad
 
